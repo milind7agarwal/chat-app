@@ -20,7 +20,7 @@ export const SocketProvider = ({ children }) => {
       return;
     }
 
-    const newSocket = io(window.location.origin, {
+    const newSocket = io(import.meta.env.VITE_BACKEND_URL, {
       withCredentials: true,
       transports: ["websocket", "polling"],
       query: {

@@ -1,0 +1,13 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://chat-app-backend-sfd6.onrender.com/api/$1"
+    },
+    {
+      "source": "/socket.io/(.*)",
+      "destination": "https://chat-app-backend-sfd6.onrender.com/socket.io/$1"
+    }
+  ]
+}
+
